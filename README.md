@@ -173,4 +173,3 @@ C:\Users\<사용자명>\AppData\Roaming\chatlog-translator\
 - 번역 실패 상태를 UI에서 더 자세히 표시
 - 단축키 사용자 설정
 - 오버레이/채팅 입력창 테마 분리
-
