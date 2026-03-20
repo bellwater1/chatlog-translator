@@ -1,0 +1,3094 @@
+{
+  "items": [
+    {
+      "source": "sanguine",
+      "target": "생귄",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "five-claw",
+      "target": "오발톱",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "grahtwood",
+      "target": "그랏우드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "auridon",
+      "target": "아우리돈",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "azurah",
+      "target": "아주라",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "gahz",
+      "target": "가즈",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "kagazal",
+      "target": "카가잘",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "daedra",
+      "target": "데이드라",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ayrenn",
+      "target": "아이렌",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "raz",
+      "target": "라즈",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "razum-dar",
+      "target": "라줌-다르",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "stirk",
+      "target": "스터크",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "swencoast",
+      "target": "스웨인코스트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "viniama",
+      "target": "비니아마",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ra gada",
+      "target": "라 가다",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "karinwe",
+      "target": "카린웨",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tomarion",
+      "target": "토마리온",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "carisea",
+      "target": "카리세아",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "duria",
+      "target": "두리아",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "eraamine",
+      "target": "에라아민",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "skald",
+      "target": "스칼드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "rigurt",
+      "target": "리거트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "farinor",
+      "target": "파리노어",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "<<1[rank/ranks]>>",
+      "target": "<<1[Rank/Ranks]>>",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "hircine",
+      "target": "허씬",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "skordo",
+      "target": "스코르도",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "nithima",
+      "target": "니티마",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "genevé delitian",
+      "target": "제네브 델리티안",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ysmair",
+      "target": "이스마이어",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "keshu",
+      "target": "케슈",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tanertor",
+      "target": "타네르토르",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "lyn georick",
+      "target": "린 조릭",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "alydine",
+      "target": "알리딘",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "aderus juven",
+      "target": "아데루스 유벤",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "oorbesh",
+      "target": "우르베쉬",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tesamoril",
+      "target": "테사모릴",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "carminia",
+      "target": "카르미니아",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sirilonwe",
+      "target": "시릴론웨",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "mihnassi",
+      "target": "미나시",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "azatha",
+      "target": "아자타",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "divath fyr",
+      "target": "디베이스 피어",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ganise nurin",
+      "target": "가니스 누린",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "gar",
+      "target": "가",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "gregoire lafont",
+      "target": "그레고아르 라퐁",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "grenna gra-kush",
+      "target": "그레나 그라-쿠쉬",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "guillaume",
+      "target": "기욤",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "helene",
+      "target": "헬린",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "hlaalu",
+      "target": "흐랄루",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "hunding",
+      "target": "훈딩",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "julius cruilius",
+      "target": "줄리우스 크룰리우스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "king casimir",
+      "target": "카시미르 왕",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "kireth vanos",
+      "target": "키레스 바노스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "lainlyn",
+      "target": "레인린",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "leki",
+      "target": "레키",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "lieutenant dubois",
+      "target": "뒤부아 중위",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "mabjaarn",
+      "target": "마브잔",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "malooc",
+      "target": "말룩",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "martine lerineaux",
+      "target": "마틴 레리노",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "mighty mordra",
+      "target": "마이티 모르드라",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "morwha",
+      "target": "모르와",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "mother murk",
+      "target": "음울 어미",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "odunn",
+      "target": "오듄",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "onsi",
+      "target": "온시",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "orgnum",
+      "target": "오그넘",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "phynaster",
+      "target": "파이나스터",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "raynor vanos",
+      "target": "레이노어 바노스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "rimmen",
+      "target": "림멘",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ruptga",
+      "target": "룹트가",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sasana at-abbas",
+      "target": "사사나 앗-압바스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "satakal",
+      "target": "사타칼",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "savirien-chorak",
+      "target": "사비리엔-코락",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sees-all-colors",
+      "target": "씨즈-올-칼라즈",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sep",
+      "target": "셉",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "stephen leveque",
+      "target": "스테판 레벡",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "svartr",
+      "target": "스바티르",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "swineherd wickton",
+      "target": "양돈업자 윅턴",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "syrabane",
+      "target": "시라바네",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tava",
+      "target": "타바",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tu'whacca",
+      "target": "투와카",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "verrik",
+      "target": "베릭",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "william nurin",
+      "target": "윌리엄 누린",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "z'en",
+      "target": "젠",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "zahra",
+      "target": "자흐라",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "zeht",
+      "target": "제트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "zhagush gro-korlag",
+      "target": "자구쉬그로-콜라그",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "valcent's",
+      "target": "발센트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ard caddach",
+      "target": "아드 카다크",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "fildgor orcthane",
+      "target": "필드고어 오크테인",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "mauloch",
+      "target": "말록",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "seht",
+      "target": "셋",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "archcanon tarvus",
+      "target": "참사회장 타브스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "canon llevule",
+      "target": "참사회원 레뷸",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "iachesis",
+      "target": "아이키시스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "aetherius",
+      "target": "에이테리우스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ahemmusa camp",
+      "target": "아헤무사 캠프",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "akavir",
+      "target": "아카비르",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "alcaire",
+      "target": "알케어",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ald velothi",
+      "target": "알드 벨로시",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ald'ruhn",
+      "target": "알드'룬",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "aleswell",
+      "target": "알레스웰",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "alik'r",
+      "target": "알리키어",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "alinor",
+      "target": "알리노어",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "anequina",
+      "target": "아네퀴나",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "anvil",
+      "target": "앤빌",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "apocrypha",
+      "target": "아포크리파",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "applewatch",
+      "target": "애플워치",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "arenthia",
+      "target": "아렌티아",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "arkthzand",
+      "target": "아크드잔드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "artaeum",
+      "target": "아르테움",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ascadian isles",
+      "target": "에스케디언 제도",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ashalmawia",
+      "target": "아샬마위아",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ashlands",
+      "target": "애쉬랜즈",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ashpit",
+      "target": "애쉬핏",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "atmora",
+      "target": "아트모라",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "attribution's share",
+      "target": "귀속의 장",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "azura's coast",
+      "target": "아주라스 코스트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "baandari trading post",
+      "target": "반다리 교역소",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "balmora",
+      "target": "발모라",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "barbas",
+      "target": "발바스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "bitter coast",
+      "target": "비터 코스트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "black boot",
+      "target": "블랙붓",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "black marsh",
+      "target": "블랙마쉬",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "blackwood",
+      "target": "블랙우드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "blankenmarch",
+      "target": "블랑켄마치",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "bleaker's way",
+      "target": "블리커의 길",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "border watch",
+      "target": "국경 감시대",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "bravil",
+      "target": "브라빌",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "brindle home",
+      "target": "브린들 홈",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "bruma",
+      "target": "브루마",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "bthar-zel",
+      "target": "브타-젤",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "bthardamz",
+      "target": "브타담즈",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "buckmoth legion fort",
+      "target": "벅모쓰 제국군 요새",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "caldera",
+      "target": "칼데라",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "cathnoquey",
+      "target": "카스노퀘이",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "cheydinhal",
+      "target": "체이딘할",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "chorrol",
+      "target": "코롤",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "coldharbour",
+      "target": "콜드하버",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "colored rooms",
+      "target": "색채의 공간",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "colovian highlands",
+      "target": "콜로비안 고원",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "cropsford",
+      "target": "크롭스포드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "crosswych",
+      "target": "크로스위시",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "cyrodiil",
+      "target": "시로딜",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "dagon fel",
+      "target": "데이건 펠",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "davon's watch",
+      "target": "다본의 감시대",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "deathland",
+      "target": "데스랜드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "direnni",
+      "target": "디레니",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "dragonstar",
+      "target": "드래곤스타",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "drakelowe",
+      "target": "드레이크로위",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ebonheart",
+      "target": "에본하트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "elinhir",
+      "target": "엘린히어",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "elsweyr",
+      "target": "엘스웨어",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "erabenimsun camp",
+      "target": "에라베님선 캠프",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "errinorne",
+      "target": "엘리노른",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "esroniet",
+      "target": "에스로니에트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "evergloam",
+      "target": "에버글롬",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "falinesti",
+      "target": "팔리네스티",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "fell's run",
+      "target": "펠의 여정",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ghostgate",
+      "target": "고스트게이트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "gilane",
+      "target": "길라네",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "gnaar mok",
+      "target": "나르 모크",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "gnisis",
+      "target": "그니시스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "gold coast",
+      "target": "골드 코스트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "graze lands",
+      "target": "그레이즈 랜즈",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "great forest",
+      "target": "그레이트 포레스트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "greenhill",
+      "target": "그린힐",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "gweden farm",
+      "target": "그웨덴 농장",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "hag fen",
+      "target": "마녀의 습지",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "hammerfell",
+      "target": "해머펠",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "harm's folly",
+      "target": "함의 폴리",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "heartlands",
+      "target": "하트랜드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "hegathe",
+      "target": "헤가테",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "high rock",
+      "target": "하이락",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "hla oad",
+      "target": "흘라 오아드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "hollow wastes",
+      "target": "공허한 불모지",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "imperial city",
+      "target": "임페리얼 시티",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ivarstead",
+      "target": "아이바스티드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "jerall mountains",
+      "target": "제랄 산맥",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "karthwatch",
+      "target": "카스워치",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "khuul",
+      "target": "쿨",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "kvatch",
+      "target": "크바치",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "kynesgrove",
+      "target": "카인즈그로브",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "leyawiin",
+      "target": "레이야윈",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "lilmoth",
+      "target": "릴모스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "lord drad's estate",
+      "target": "드라드 공의 영지",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "lord rugdumph's estate",
+      "target": "로그덤프 공의 영지",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "lost valley redoubt",
+      "target": "잃어버린 계곡 보루",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "maar gan",
+      "target": "마르 간",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "marbruk",
+      "target": "마브룩",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "masser",
+      "target": "매서",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "merethic",
+      "target": "머레틱",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "misty grove",
+      "target": "환상의 숲",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "molag amur",
+      "target": "몰라그 아무르",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "molag mar",
+      "target": "몰라그 마르",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "moonshadow",
+      "target": "문섀도우",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "morrowind",
+      "target": "모로윈드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "morthal",
+      "target": "모쌀",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "mournhold",
+      "target": "모운홀드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "murkwater",
+      "target": "머크워터",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "nchuand-zel",
+      "target": "니추안드-젤",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "nchuleft",
+      "target": "누슈레프트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "nchuleftingth",
+      "target": "누슈레프팅쓰",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "nibenay",
+      "target": "니베네이",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "oblivion",
+      "target": "오블리비언",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "odiil farm",
+      "target": "오딜 농장",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "orsinium",
+      "target": "오시니움",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "pelagiad",
+      "target": "펠라지아드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "pell's gate",
+      "target": "펠의 관문",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "pellitine",
+      "target": "펠리틴",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "pits",
+      "target": "핏",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "priory of the nine",
+      "target": "나인 디바인의 수도원",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "pyandonea",
+      "target": "피안도니아",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "quagmire",
+      "target": "퀘그마이어",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "rebel's retreat",
+      "target": "반란군의 도피처",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "rellenthil",
+      "target": "렐런틸",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "rihad",
+      "target": "리하드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "rkindaleft",
+      "target": "르킨다레프트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "roscrea",
+      "target": "로스크레아",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sadrith mora",
+      "target": "사드리스 모라",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sancre tor",
+      "target": "생커 토르",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "scuttling void",
+      "target": "절망의 공허",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sea of pearls",
+      "target": "진주의 바다",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "secunda",
+      "target": "세쿤다",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sentinel",
+      "target": "센티넬",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "seyda neen",
+      "target": "세이다 닌",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "shardrock",
+      "target": "샤드록",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sheogorad",
+      "target": "쉐오고라드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "shetcombe farm",
+      "target": "셰트콤브 농장",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "shornhelm",
+      "target": "숀헬름",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "silvenar",
+      "target": "실베나",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "skaven",
+      "target": "스카벤",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "skingrad",
+      "target": "스킨그라드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "skyrim",
+      "target": "스카이림",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "slag town",
+      "target": "슬라그 타운",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "solstheim",
+      "target": "솔스트하임",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "starved plain",
+      "target": "굶주린 평원",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "stros m'kai",
+      "target": "스트로스 므카이",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "summerset",
+      "target": "서머셋",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sunscale ruin",
+      "target": "해비늘 유적지",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "suran",
+      "target": "수란",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "taneth",
+      "target": "타네스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tel branora",
+      "target": "텔 브라노라",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tel fyr",
+      "target": "텔 피어",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tel mora",
+      "target": "텔 모라",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tel naga",
+      "target": "텔 나가",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tel vos",
+      "target": "텔 보스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "clockwork city",
+      "target": "클락워크 시티",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "thizzrini",
+      "target": "티즈리니",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "thras",
+      "target": "쓰라스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "umbriel",
+      "target": "움브리엘",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "urshilaku camp",
+      "target": "우르실라쿠 캠프",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "valenwood",
+      "target": "발렌우드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "valus mountains",
+      "target": "발루스 산맥",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "vivec",
+      "target": "비벡",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "volenfell",
+      "target": "볼렌펠",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "vos",
+      "target": "보스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "vvardenfell",
+      "target": "바덴펠",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "water's edge",
+      "target": "워터스 엣지",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "wayrest",
+      "target": "웨이레스트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "west gash",
+      "target": "웨스트 게쉬",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "west weald",
+      "target": "웨스트 윌드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "weye",
+      "target": "웨예",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "weynon priory",
+      "target": "웨이넌 수도원",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "whitmond farm",
+      "target": "위트몬드 농장",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "yneslea",
+      "target": "이네슬레아",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "yokuda",
+      "target": "요쿠다",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "arcanist",
+      "target": "도기공",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "archcanon",
+      "target": "참사회장",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "alchemist",
+      "target": "연금술사",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "almsivi",
+      "target": "암시비",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ayleid",
+      "target": "에일리드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "battlereeve",
+      "target": "전투행정관",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "canonrreve",
+      "target": "규범행정관",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "blacksmith",
+      "target": "대장장이",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "bloody fist",
+      "target": "피투성이 주먹단",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "canon",
+      "target": "성직자",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "chimer",
+      "target": "카이머",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "chokethorn",
+      "target": "질식가시",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "clothier",
+      "target": "재봉사",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "cultist",
+      "target": "광신도",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "divine prosecution",
+      "target": "디바인 종사",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "dreugh",
+      "target": "드레그",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "fabricant",
+      "target": "파브리칸트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "firepot spiders",
+      "target": "화염단지 거미",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "great burn",
+      "target": "대발화",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "green pact",
+      "target": "녹색 조약",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "headman",
+      "target": "촌장",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "high kinload",
+      "target": "고위 혈족군주",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "hoarvor",
+      "target": "호어보르",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "iron wheel",
+      "target": "쇠바퀴단",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "jarl",
+      "target": "얄",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "kinhouse",
+      "target": "가문 저택",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "kinlady / kinload",
+      "target": "혈족군주",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "knahaten flu",
+      "target": "나허튼 독감",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "mane",
+      "target": "메인",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "memory stone",
+      "target": "기억의 돌",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ordinators",
+      "target": "신성집행관",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "provisioner",
+      "target": "요리사",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "red rook",
+      "target": "붉은 떼까마귀단",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "skaafin",
+      "target": "스카핀",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sorcerer",
+      "target": "소서러",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "soul shriven",
+      "target": "영혼 없는자",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "stonefire cult",
+      "target": "돌불꽃 숭배자",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "stormfist",
+      "target": "스톰피스트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sword-disciple",
+      "target": "검도생",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sword-singer",
+      "target": "소드 싱어",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "thane",
+      "target": "종사",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "torchbug",
+      "target": "횃불벌레",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "treethane",
+      "target": "나무종사",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tribunal",
+      "target": "트라이뷰널",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "vestige",
+      "target": "잔존자",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "vicecanon",
+      "target": "바이스캐넌",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "welkynd",
+      "target": "웰킨드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "withered hand",
+      "target": "메마른 손길단",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "woodworker",
+      "target": "목세공사",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "crypt",
+      "target": "지하묘지",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "dremora",
+      "target": "드레모라",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "kinlady",
+      "target": "혈족군주",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "kinlord",
+      "target": "혈족군주",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sload",
+      "target": "슬로드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "nebarra",
+      "target": "네바라",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "proxy queen",
+      "target": "대리 여왕",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "omen",
+      "target": "전조자",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sapiarchs",
+      "target": "새피아크",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tonal architecture",
+      "target": "음향 설계기",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tonal architect",
+      "target": "음향 설계자",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "aurbic",
+      "target": "오르빅",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "daedric prince",
+      "target": "데이드릭 프린스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "daedra lord",
+      "target": "데이드라 군주",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "pocket realm",
+      "target": "주머니 영역",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "hat",
+      "target": "모자",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "jerkin",
+      "target": "조끼",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "breeches",
+      "target": "바지",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "epaulets",
+      "target": "어깨장식",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "shoes",
+      "target": "신발",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "gloves",
+      "target": "장갑",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sash",
+      "target": "허리띠",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "guards",
+      "target": "다리보호대",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "arm cops",
+      "target": "어깨보호대",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "bracers",
+      "target": "팔목보호대",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "belt",
+      "target": "벨트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "helm",
+      "target": "투구",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "cuirass",
+      "target": "흉갑",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "pauldrons",
+      "target": "견갑",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sabatons",
+      "target": "쇠구두",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "gauntlets",
+      "target": "건틀렛",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "visage",
+      "target": "철면갑",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "mask",
+      "target": "가죽마스크",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "guise",
+      "target": "천가리개",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "robe",
+      "target": "로브",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "axe",
+      "target": "도끼",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "battle axe",
+      "target": "전투도끼",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "maul",
+      "target": "전투망치",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sword",
+      "target": "검",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "greatsword",
+      "target": "대검",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "bow",
+      "target": "활",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "mace",
+      "target": "철퇴",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "dagger",
+      "target": "단검",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "restoration staff",
+      "target": "치유 지팡이",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "lightning staff",
+      "target": "전격 지팡이",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ice staff",
+      "target": "냉기 지팡이",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "inferno staff",
+      "target": "화염 지팡이",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "shield",
+      "target": "방패",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ring",
+      "target": "반지",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "necklace",
+      "target": "목걸이",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "blade",
+      "target": "날",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sip of",
+      "target": "한 모금의",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tincture of",
+      "target": "아주 작은",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "serum of",
+      "target": "조금 작은",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "dram of",
+      "target": "작은",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "effusion of",
+      "target": "마실만한",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "potion of",
+      "target": "평범한",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "draught of",
+      "target": "괜찮은",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "solution of",
+      "target": "유용한",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "philter of",
+      "target": "정제한",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "elixir of",
+      "target": "특효의",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "panacea of",
+      "target": "만능의",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "distillate of",
+      "target": "증류한",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "essence of",
+      "target": "정수의",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "xanmeer",
+      "target": "잔미어",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "bok-xul",
+      "target": "보크-줄",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "alten meerhleel",
+      "target": "알튼 미릴",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "liimoth",
+      "target": "릴모스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "murkmire",
+      "target": "머크마이어",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "cyrodillic collection",
+      "target": "시로딜 유물 복원단",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "black guard",
+      "target": "블랙 가드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tomb of many spears",
+      "target": "수없이 많은 창의 무덤",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "wither-vault",
+      "target": "말라붙은 지하실",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "echoing hollow",
+      "target": "메아리치는 구덩이",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "blackrose prison",
+      "target": "블랙로즈 감옥",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "swallowed grove",
+      "target": "삼켜진 숲",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "dreaming nest",
+      "target": "꿈꾸는 둥지",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ixtaxh xanmeer",
+      "target": "이시타시 잔미어",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "dead-water",
+      "target": "죽은-물",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "bright-throat",
+      "target": "밝은-목",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "root-whisper",
+      "target": "뿌리-속삭임",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "remnant of argon",
+      "target": "아르곤의 유산",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "grave-stake",
+      "target": "무덤-말뚝",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "xul-vaat",
+      "target": "쥴-바트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "chime",
+      "target": "풍경",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "nightbloom vines",
+      "target": "나이트블룸 덩굴",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "flint vine",
+      "target": "플린트 덩굴",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "xinchei-konu",
+      "target": "신체이-코누",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "calender tablet",
+      "target": "달력 석판",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ku-vastei",
+      "target": "쿠-바스테이",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "vakka stone",
+      "target": "바카석",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "starblossom",
+      "target": "별꽃",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "hist",
+      "target": "히스트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "beeko",
+      "target": "비코",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ojel",
+      "target": "오젤",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "saxhleel",
+      "target": "삭스릴",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "naga-kur",
+      "target": "나가-쿠어",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "kaoc",
+      "target": "캐오크",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "dry skin",
+      "target": "마른피부, 메마른 피부 등으로 혼용",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "teeba-enoo",
+      "target": "티바-에누",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "teeba-hatsei",
+      "target": "티바-핫세이",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "egg-kin",
+      "target": "알-일족",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "egg-sister",
+      "target": "알-자매",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "egg-brother",
+      "target": "알-형제",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "naga",
+      "target": "나가",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "kaal",
+      "target": "카알",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "pahnjees/fumer",
+      "target": "판지",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "naheesh",
+      "target": "나히쉬",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "death-hunts",
+      "target": "죽음-사냥",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "xul-motas",
+      "target": "줄-모타",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "dream-wallow",
+      "target": "꿈-뒹굴기",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "kirstaleth",
+      "target": "키르스탈레스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "zadaza",
+      "target": "자다자",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "famia mercius",
+      "target": "파미아",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "concordia mercius",
+      "target": "콘코디아 메르시우스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "varo hosidias",
+      "target": "바로 호시디아스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "bolu",
+      "target": "볼루",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "xukas",
+      "target": "주카스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "kassandra",
+      "target": "카산드라",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "jaxsik-orrn",
+      "target": "작시크-오른",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "whiptail",
+      "target": "윕테일",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ki-at",
+      "target": "키-앗",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "shuvu",
+      "target": "슈부",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "heetzasi",
+      "target": "힛자시",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tsojei",
+      "target": "쏘제이",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "sithis",
+      "target": "시디스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "jekka-wass vozei",
+      "target": "제카-와스 보제이",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "nisswo paraxeeh",
+      "target": "니스우 파라지",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "baxilt-gah",
+      "target": "박실트-가",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "walks-like-thunders",
+      "target": "워크-라이크-썬더",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "wamasu",
+      "target": "와마수",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "bog-blights",
+      "target": "보그-브라이츠",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "etra of the many spears",
+      "target": "수없이 많은 창 에트라",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "haj mota",
+      "target": "하지 모타",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "miregaunts",
+      "target": "마이어건트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "root-herald",
+      "target": "뿌리-전령",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "chime-maker",
+      "target": "풍경-장인",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "egg-tender",
+      "target": "알-돌보미",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "egg-handler",
+      "target": "알-관리자",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "grave-singer",
+      "target": "무덤-노래꾼",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tree-minder",
+      "target": "나무지기",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "nisswo",
+      "target": "니스우",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "dream-talker",
+      "target": "꿈-이야기꾼",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "rootmender",
+      "target": "루트멘더/ 뿌리치유자",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "nord",
+      "target": "노드",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "soul gem",
+      "target": "소울젬",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "alliance",
+      "target": "연합",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ability",
+      "target": "어빌리티",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "mundus stone",
+      "target": "선돌",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tel var stone",
+      "target": "텔 바 스톤",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "glyph",
+      "target": "글리프",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "potency",
+      "target": "포텐시",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "essence",
+      "target": "에센스",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "aspect",
+      "target": "애스펙트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ultimate ability",
+      "target": "궁극기",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "enchant",
+      "target": "마법부여",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "enchantment",
+      "target": "마법부여 효과",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "hookpoint",
+      "target": "훅 포인트",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "master writ",
+      "target": "마스터 제작 의뢰서",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "writ voucher",
+      "target": "의뢰 달성 증명서",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "morph",
+      "target": "변이",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "home show",
+      "target": "홈 쇼",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "stowing",
+      "target": "수납",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "xivkyn",
+      "target": "지브킨",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "quality",
+      "target": "등급",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "trait",
+      "target": "특성",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "trait gem",
+      "target": "특성젬",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "deposit",
+      "target": "보관하기",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "withdraw",
+      "target": "꺼내기",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "order of the hour",
+      "target": "시간 지배자",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "barbaric",
+      "target": "야만인",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "outlaws refuge",
+      "target": "무법자의 은신처",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tabard",
+      "target": "휘장",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "steal enemy's life force",
+      "target": "생명력 흡수",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "trial",
+      "target": "트라이얼",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "ram",
+      "target": "공성추",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "soul reservoir",
+      "target": "영혼 저장고",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "riding",
+      "target": "탑승",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "murtag",
+      "target": "무르타그",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "tamriel",
+      "target": "탐리엘",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "order of the black worm",
+      "target": "검은 벌레단",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "nirn",
+      "target": "넌",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "brulo rlane",
+      "target": "브룰로 르레인",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "vanus galerion",
+      "target": "바누스 갈레리온",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "mirmal",
+      "target": "미르말",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "writhing wall",
+      "target": "몸부림치는 벽",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "worm cult",
+      "target": "벌레 교단",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "meridia",
+      "target": "메리디아",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "azah",
+      "target": "아자",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "mannimarco",
+      "target": "매니마코",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "<<11>>",
+      "target": "<<11>>",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "<<10>>",
+      "target": "<<10>>",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "<<9>>",
+      "target": "<<9>>",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "<<8>>",
+      "target": "<<8>>",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "<<7>>",
+      "target": "<<7>>",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "<<6>>",
+      "target": "<<6>>",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "<<5>>",
+      "target": "<<5>>",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "<<4>>",
+      "target": "<<4>>",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "<<3>>",
+      "target": "<<3>>",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "<<2>>",
+      "target": "<<2>>",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    },
+    {
+      "source": "<<1>>",
+      "target": "<<1>>",
+      "type": "ESOKR glossary",
+      "role": "proper_noun"
+    }
+  ]
+}

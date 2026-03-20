@@ -1,0 +1,57 @@
+{
+  "name": "chatlog-translator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ESO ChatLog based translator desktop app",
+  "main": "dist-electron/main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k \"npm:dev:renderer\" \"npm:dev:electron:watch\" \"npm:dev:app\"",
+    "dev:renderer": "vite",
+    "dev:electron:watch": "tsc -w -p tsconfig.electron.json",
+    "dev:app": "wait-on tcp:5173 file:dist-electron/main.js && nodemon --watch dist-electron --ext js --exec \"electron .\"",
+    "build": "npm run build:renderer && npm run build:electron",
+    "build:renderer": "vite build",
+    "build:electron": "tsc -p tsconfig.electron.json",
+    "dist": "npm run build && electron-builder",
+    "preview": "vite preview"
+  },
+  "build": {
+    "appId": "com.esotrans.chatlogtranslator",
+    "productName": "ESO ChatLog Translator",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "build/**/*",
+      "resources/**/*",
+      "package.json"
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    }
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "concurrently": "^9.1.2",
+    "electron": "^35.3.0",
+    "electron-builder": "^26.0.12",
+    "nodemon": "^3.1.10",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "wait-on": "^8.0.3"
+  }
+}
