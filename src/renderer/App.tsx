@@ -28,12 +28,14 @@ type DictionaryItem = {
   role: DictionaryRole;
 };
 
-type TranslationProvider = "azure" | "deepl" | "custom";
+type TranslationProvider = "azure" | "deepl";
 
 type ApiSettings = {
   translationProvider: TranslationProvider;
-  apiKey: string;
-  apiRegion: string;
+  azureApiKey: string;
+  azureApiRegion: string;
+  deeplApiKey: string;
+  deeplApiEndpoint: string;
 };
 
 type ChatLogStatus = {
@@ -51,8 +53,10 @@ type OverlayPreferences = {
   showOnlyWhenEsoRunning: boolean;
   chatLogPath: string;
   translationProvider: TranslationProvider;
-  apiKey: string;
-  apiRegion: string;
+  azureApiKey: string;
+  azureApiRegion: string;
+  deeplApiKey: string;
+  deeplApiEndpoint: string;
   enabledChannels: string[];
   savedBounds: {
     x: number;
@@ -167,8 +171,10 @@ export function App() {
   const [dictionaryType, setDictionaryType] = useState("사용자 정의");
   const [dictionaryRole, setDictionaryRole] = useState<DictionaryRole>("abbreviation");
   const [translationProvider, setTranslationProvider] = useState<TranslationProvider>("azure");
-  const [apiKey, setApiKey] = useState("");
-  const [apiRegion, setApiRegion] = useState("");
+  const [azureApiKey, setAzureApiKey] = useState("");
+  const [azureApiRegion, setAzureApiRegion] = useState("");
+  const [deeplApiKey, setDeeplApiKey] = useState("");
+  const [deeplApiEndpoint, setDeeplApiEndpoint] = useState("https://api-free.deepl.com");
   const [toastMessage, setToastMessage] = useState<string | null>(null);
   const feedListRef = useRef<HTMLDivElement | null>(null);
   const toastTimeoutRef = useRef<number | null>(null);
@@ -191,8 +197,10 @@ export function App() {
       setShowOnlyWhenEsoRunning(preferences.showOnlyWhenEsoRunning ?? true);
       setChatLogPathState(preferences.chatLogPath);
       setTranslationProvider(preferences.translationProvider);
-      setApiKey(preferences.apiKey);
-      setApiRegion(preferences.apiRegion);
+      setAzureApiKey(preferences.azureApiKey ?? "");
+      setAzureApiRegion(preferences.azureApiRegion ?? "");
+      setDeeplApiKey(preferences.deeplApiKey ?? "");
+      setDeeplApiEndpoint(preferences.deeplApiEndpoint ?? "https://api-free.deepl.com");
       setChannels((current) =>
         current.map((item) => ({
           ...item,
@@ -380,8 +388,10 @@ export function App() {
   async function handleSaveApiSettings() {
     await window.electronAPI?.setApiSettings?.({
       translationProvider,
-      apiKey,
-      apiRegion
+      azureApiKey,
+      azureApiRegion,
+      deeplApiKey,
+      deeplApiEndpoint
     });
     showToast("저장되었습니다.");
   }
@@ -389,8 +399,10 @@ export function App() {
   async function handleTestApiSettings() {
     const result = await window.electronAPI?.testApiSettings?.({
       translationProvider,
-      apiKey,
-      apiRegion
+      azureApiKey,
+      azureApiRegion,
+      deeplApiKey,
+      deeplApiEndpoint
     });
     if (result?.message) {
       showToast(result.message);
@@ -724,44 +736,77 @@ export function App() {
                       <strong>번역 공급자</strong>
                     </div>
                     <div className="select-control">
-                      <select
-                        value={translationProvider}
-                        onChange={(event) => setTranslationProvider(event.target.value as TranslationProvider)}
-                      >
-                        <option value="azure">Azure Translator</option>
-                        <option value="deepl">DeepL</option>
-                        <option value="custom">Custom</option>
-                      </select>
+                        <select
+                          value={translationProvider}
+                          onChange={(event) => setTranslationProvider(event.target.value as TranslationProvider)}
+                        >
+                          <option value="azure">Azure Translator</option>
+                          <option value="deepl">DeepL</option>
+                        </select>
+                      </div>
                     </div>
-                  </div>
 
-                  <div className="settings-row settings-row-divider settings-row-stack">
-                    <div className="setting-copy">
-                      <strong>API Key</strong>
-                    </div>
-                    <div className="path-control path-control-compact">
-                      <input
-                        type="password"
-                        value={apiKey}
-                        onChange={(event) => setApiKey(event.target.value)}
-                        placeholder="API Key를 입력하세요."
-                      />
-                    </div>
-                  </div>
+                    {translationProvider === "azure" ? (
+                      <>
+                        <div className="settings-row settings-row-divider settings-row-stack">
+                          <div className="setting-copy">
+                            <strong>Azure API Key</strong>
+                          </div>
+                          <div className="path-control path-control-compact">
+                            <input
+                              type="password"
+                              value={azureApiKey}
+                              onChange={(event) => setAzureApiKey(event.target.value)}
+                              placeholder="Azure API Key를 입력하세요."
+                            />
+                          </div>
+                        </div>
 
-                  <div className="settings-row settings-row-divider settings-row-stack">
-                    <div className="setting-copy">
-                      <strong>Region</strong>
-                    </div>
-                    <div className="path-control path-control-compact">
-                      <input
-                        type="text"
-                        value={apiRegion}
-                        onChange={(event) => setApiRegion(event.target.value)}
-                        placeholder="예: koreacentral"
-                      />
-                    </div>
-                  </div>
+                        <div className="settings-row settings-row-divider settings-row-stack">
+                          <div className="setting-copy">
+                            <strong>Azure Region</strong>
+                          </div>
+                          <div className="path-control path-control-compact">
+                            <input
+                              type="text"
+                              value={azureApiRegion}
+                              onChange={(event) => setAzureApiRegion(event.target.value)}
+                              placeholder="예: koreacentral"
+                            />
+                          </div>
+                        </div>
+                      </>
+                    ) : (
+                      <>
+                        <div className="settings-row settings-row-divider settings-row-stack">
+                          <div className="setting-copy">
+                            <strong>DeepL API Key</strong>
+                          </div>
+                          <div className="path-control path-control-compact">
+                            <input
+                              type="password"
+                              value={deeplApiKey}
+                              onChange={(event) => setDeeplApiKey(event.target.value)}
+                              placeholder="DeepL API Key를 입력하세요."
+                            />
+                          </div>
+                        </div>
+
+                        <div className="settings-row settings-row-divider settings-row-stack">
+                          <div className="setting-copy">
+                            <strong>DeepL Endpoint</strong>
+                          </div>
+                          <div className="path-control path-control-compact">
+                            <input
+                              type="text"
+                              value={deeplApiEndpoint}
+                              onChange={(event) => setDeeplApiEndpoint(event.target.value)}
+                              placeholder="예: https://api-free.deepl.com"
+                            />
+                          </div>
+                        </div>
+                      </>
+                    )}
 
                   <div className="settings-row settings-row-divider">
                     <div className="setting-copy">

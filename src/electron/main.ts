@@ -24,9 +24,11 @@ type OverlayPreferences = {
   showOnlyWhenEsoRunning: boolean;
   savedBounds: OverlayBounds | null;
   chatLogPath: string;
-  translationProvider: "azure" | "deepl" | "custom";
-  apiKey: string;
-  apiRegion: string;
+  translationProvider: "azure" | "deepl";
+  azureApiKey: string;
+  azureApiRegion: string;
+  deeplApiKey: string;
+  deeplApiEndpoint: string;
   enabledChannels: string[];
 };
 
@@ -61,9 +63,11 @@ const overlayState = {
   messageCount: 3,
   showOnlyWhenEsoRunning: true,
   chatLogPath: "",
-  translationProvider: "azure" as "azure" | "deepl" | "custom",
-  apiKey: "",
-  apiRegion: "",
+  translationProvider: "azure" as "azure" | "deepl",
+  azureApiKey: "",
+  azureApiRegion: "",
+  deeplApiKey: "",
+  deeplApiEndpoint: "https://api-free.deepl.com",
   dictionaryItems: [
     { source: "WTT", target: "교환 구함", type: "채팅", role: "abbreviation" },
     { source: "trial", target: "트라이얼", type: "전투", role: "game_term" },
@@ -518,11 +522,25 @@ function canTranslate() {
 }
 
 function canUseTranslationProvider() {
-  return (
-    overlayState.translationProvider === "azure" &&
-    overlayState.apiKey.trim().length > 0 &&
-    overlayState.apiRegion.trim().length > 0
-  );
+  if (overlayState.translationProvider === "azure") {
+    return (
+      overlayState.azureApiKey.trim().length > 0 &&
+      overlayState.azureApiRegion.trim().length > 0
+    );
+  }
+
+  if (overlayState.translationProvider === "deepl") {
+    return (
+      overlayState.deeplApiKey.trim().length > 0 &&
+      overlayState.deeplApiEndpoint.trim().length > 0
+    );
+  }
+
+  return false;
+}
+
+function getDeepLApiBase() {
+  return overlayState.deeplApiEndpoint.trim().replace(/\/+$/, "");
 }
 
 async function translateWithAzure(text: string) {
@@ -555,8 +573,8 @@ async function translateWithAzure(text: string) {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        "Ocp-Apim-Subscription-Key": overlayState.apiKey.trim(),
-        "Ocp-Apim-Subscription-Region": overlayState.apiRegion.trim()
+        "Ocp-Apim-Subscription-Key": overlayState.azureApiKey.trim(),
+        "Ocp-Apim-Subscription-Region": overlayState.azureApiRegion.trim()
       },
       body: JSON.stringify([{ text: normalizedText }])
     }
@@ -627,8 +645,8 @@ async function translateWithAzureDirection(text: string, from: "en" | "ko", to: 
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        "Ocp-Apim-Subscription-Key": overlayState.apiKey.trim(),
-        "Ocp-Apim-Subscription-Region": overlayState.apiRegion.trim()
+        "Ocp-Apim-Subscription-Key": overlayState.azureApiKey.trim(),
+        "Ocp-Apim-Subscription-Region": overlayState.azureApiRegion.trim()
       },
       body: JSON.stringify([{ text: normalizedText }])
     }
@@ -665,6 +683,80 @@ async function translateWithAzureDirection(text: string, from: "en" | "ko", to: 
   }>;
 
   const translated = data[0]?.translations?.[0]?.text?.trim() || normalizedText;
+  translationCache.set(cacheKey, translated);
+  return translated;
+}
+
+async function translateWithDeepLDirection(text: string, from: "en" | "ko", to: "en" | "ko") {
+  const normalizedText = stripEsoMarkup(text);
+  if (!normalizedText) {
+    return text;
+  }
+
+  const cacheKey = `deepl:${from}:${to}:${normalizedText}`;
+  const cached = translationCache.get(cacheKey);
+  if (cached) {
+    console.info("[translator] cache hit", {
+      provider: "deepl",
+      direction: `${from}->${to}`,
+      length: normalizedText.length,
+      preview: normalizedText.slice(0, 80)
+    });
+    return cached;
+  }
+
+  console.info("[translator] request", {
+    provider: "deepl",
+    direction: `${from}->${to}`,
+    mode: "single",
+    length: normalizedText.length,
+    preview: normalizedText.slice(0, 80)
+  });
+
+  const response = await fetch(`${getDeepLApiBase()}/v2/translate`, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      Authorization: `DeepL-Auth-Key ${overlayState.deeplApiKey.trim()}`
+    },
+    body: JSON.stringify({
+      text: [normalizedText],
+      source_lang: from.toUpperCase(),
+      target_lang: to.toUpperCase()
+    })
+  });
+
+  console.info("[translator] response", {
+    provider: "deepl",
+    direction: `${from}->${to}`,
+    mode: "single",
+    status: response.status,
+    ok: response.ok,
+    length: normalizedText.length
+  });
+
+  if (!response.ok) {
+    console.error("[translator] request failed", {
+      provider: "deepl",
+      direction: `${from}->${to}`,
+      mode: "single",
+      status: response.status,
+      preview: normalizedText.slice(0, 80)
+    });
+    appendErrorLog("translator.deepl.direction", {
+      from,
+      to,
+      status: response.status,
+      preview: normalizedText.slice(0, 160)
+    });
+    throw new Error(`DeepL request failed: ${response.status}`);
+  }
+
+  const data = (await response.json()) as {
+    translations?: Array<{ text?: string }>;
+  };
+
+  const translated = data.translations?.[0]?.text?.trim() || normalizedText;
   translationCache.set(cacheKey, translated);
   return translated;
 }
@@ -709,8 +801,8 @@ async function translateBatchWithAzure(texts: string[]) {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        "Ocp-Apim-Subscription-Key": overlayState.apiKey.trim(),
-        "Ocp-Apim-Subscription-Region": overlayState.apiRegion.trim()
+        "Ocp-Apim-Subscription-Key": overlayState.azureApiKey.trim(),
+        "Ocp-Apim-Subscription-Region": overlayState.azureApiRegion.trim()
       },
       body: JSON.stringify(uncachedTexts.map((text) => ({ text })))
     }
@@ -754,6 +846,91 @@ async function translateBatchWithAzure(texts: string[]) {
   return translatedResults;
 }
 
+async function translateBatchWithDeepL(texts: string[]) {
+  const normalizedTexts = texts.map((text) =>
+    applyDictionary(stripEsoMarkup(text), ["abbreviation", "proper_noun", "pattern"])
+  );
+  const translatedResults = [...normalizedTexts];
+  const uncachedTexts: string[] = [];
+  const uncachedIndexes: number[] = [];
+
+  normalizedTexts.forEach((text, index) => {
+    if (!text) {
+      return;
+    }
+
+    const cached = translationCache.get(`deepl:en:ko:${text}`);
+    if (cached) {
+      translatedResults[index] = cached;
+      return;
+    }
+
+    uncachedTexts.push(text);
+    uncachedIndexes.push(index);
+  });
+
+  if (uncachedTexts.length === 0) {
+    return translatedResults;
+  }
+
+  console.info("[translator] request", {
+    provider: "deepl",
+    mode: "batch",
+    count: uncachedTexts.length,
+    previews: uncachedTexts.slice(0, 3).map((text) => text.slice(0, 60))
+  });
+
+  const response = await fetch(`${getDeepLApiBase()}/v2/translate`, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      Authorization: `DeepL-Auth-Key ${overlayState.deeplApiKey.trim()}`
+    },
+    body: JSON.stringify({
+      text: uncachedTexts,
+      source_lang: "EN",
+      target_lang: "KO"
+    })
+  });
+
+  console.info("[translator] response", {
+    provider: "deepl",
+    mode: "batch",
+    status: response.status,
+    ok: response.ok,
+    count: uncachedTexts.length
+  });
+
+  if (!response.ok) {
+    console.error("[translator] request failed", {
+      provider: "deepl",
+      mode: "batch",
+      status: response.status,
+      count: uncachedTexts.length,
+      previews: uncachedTexts.slice(0, 3).map((text) => text.slice(0, 60))
+    });
+    appendErrorLog("translator.deepl.batch", {
+      status: response.status,
+      count: uncachedTexts.length,
+      previews: uncachedTexts.slice(0, 5).map((text) => text.slice(0, 160))
+    });
+    throw new Error(`DeepL request failed: ${response.status}`);
+  }
+
+  const data = (await response.json()) as {
+    translations?: Array<{ text?: string }>;
+  };
+
+  uncachedTexts.forEach((text, batchIndex) => {
+    const translated = data.translations?.[batchIndex]?.text?.trim() || text;
+    const postprocessed = applyDictionary(translated, ["game_term", "expression_fix"]);
+    translationCache.set(`deepl:en:ko:${text}`, postprocessed);
+    translatedResults[uncachedIndexes[batchIndex]] = postprocessed;
+  });
+
+  return translatedResults;
+}
+
 async function translateText(text: string) {
   if (!canTranslate()) {
     return applyDictionary(stripEsoMarkup(text), [
@@ -772,6 +949,16 @@ async function translateText(text: string) {
       "pattern"
     ]);
     const translated = await translateWithAzure(preprocessed);
+    return applyDictionary(translated, ["game_term", "expression_fix"]);
+  }
+
+  if (overlayState.translationProvider === "deepl") {
+    const preprocessed = applyDictionary(stripEsoMarkup(text), [
+      "abbreviation",
+      "proper_noun",
+      "pattern"
+    ]);
+    const translated = await translateWithDeepLDirection(preprocessed, "en", "ko");
     return applyDictionary(translated, ["game_term", "expression_fix"]);
   }
 
@@ -794,7 +981,7 @@ async function translateEntries(entries: ChatLogEntry[]) {
       setTranslationStatusLabel("번역 중");
     }
 
-    if (overlayState.translationProvider === "azure" && canTranslate()) {
+      if (overlayState.translationProvider === "azure" && canTranslate()) {
       const batchSize = 10;
       const translatedEntries: ChatLogEntry[] = [];
 
@@ -820,9 +1007,39 @@ async function translateEntries(entries: ChatLogEntry[]) {
         );
       }
 
-      setTranslationStatusLabel("번역 준비 완료");
-      return translatedEntries;
-    }
+        setTranslationStatusLabel("번역 준비 완료");
+        return translatedEntries;
+      }
+
+      if (overlayState.translationProvider === "deepl" && canTranslate()) {
+        const batchSize = 10;
+        const translatedEntries: ChatLogEntry[] = [];
+
+        for (let index = 0; index < entries.length; index += batchSize) {
+          const batch = entries.slice(index, index + batchSize);
+          const translatedTexts = await translateBatchWithDeepL(
+            batch.map((entry) => entry.original)
+          );
+
+          translatedEntries.push(
+            ...batch.map((entry, batchIndex) => ({
+              ...entry,
+              translated:
+                translatedTexts[batchIndex] ||
+                applyDictionary(stripEsoMarkup(entry.original), [
+                  "abbreviation",
+                  "proper_noun",
+                  "game_term",
+                  "pattern",
+                  "expression_fix"
+                ])
+            }))
+          );
+        }
+
+        setTranslationStatusLabel("번역 준비 완료");
+        return translatedEntries;
+      }
 
     const fallbackEntries = await Promise.all(
       entries.map(async (entry) => ({
@@ -1021,13 +1238,15 @@ function saveOverlayPreferences() {
     opacity: overlayState.opacity,
     messageCount: overlayState.messageCount,
     showOnlyWhenEsoRunning: overlayState.showOnlyWhenEsoRunning,
-    savedBounds: overlayState.savedBounds,
-    chatLogPath: overlayState.chatLogPath,
-    translationProvider: overlayState.translationProvider,
-    apiKey: overlayState.apiKey,
-    apiRegion: overlayState.apiRegion,
-    enabledChannels: overlayState.enabledChannels
-  };
+      savedBounds: overlayState.savedBounds,
+      chatLogPath: overlayState.chatLogPath,
+      translationProvider: overlayState.translationProvider,
+      azureApiKey: overlayState.azureApiKey,
+      azureApiRegion: overlayState.azureApiRegion,
+      deeplApiKey: overlayState.deeplApiKey,
+      deeplApiEndpoint: overlayState.deeplApiEndpoint,
+      enabledChannels: overlayState.enabledChannels
+    };
 
   fs.writeFileSync(getSettingsPath(), JSON.stringify(preferences, null, 2), "utf8");
 }
@@ -1062,13 +1281,25 @@ function loadOverlayPreferences() {
     overlayState.savedBounds = isOverlayBounds(parsed.savedBounds) ? parsed.savedBounds : null;
     overlayState.chatLogPath =
       typeof parsed.chatLogPath === "string" ? parsed.chatLogPath : overlayState.chatLogPath;
-    overlayState.translationProvider =
-      parsed.translationProvider === "deepl" || parsed.translationProvider === "custom"
-        ? parsed.translationProvider
-        : "azure";
-    overlayState.apiKey = typeof parsed.apiKey === "string" ? parsed.apiKey : overlayState.apiKey;
-    overlayState.apiRegion =
-      typeof parsed.apiRegion === "string" ? parsed.apiRegion : overlayState.apiRegion;
+      overlayState.translationProvider = parsed.translationProvider === "deepl" ? "deepl" : "azure";
+      overlayState.azureApiKey =
+        typeof parsed.azureApiKey === "string"
+          ? parsed.azureApiKey
+          : typeof (parsed as { apiKey?: unknown }).apiKey === "string"
+            ? ((parsed as { apiKey?: string }).apiKey ?? "")
+            : overlayState.azureApiKey;
+      overlayState.azureApiRegion =
+        typeof parsed.azureApiRegion === "string"
+          ? parsed.azureApiRegion
+          : typeof (parsed as { apiRegion?: unknown }).apiRegion === "string"
+            ? ((parsed as { apiRegion?: string }).apiRegion ?? "")
+            : overlayState.azureApiRegion;
+      overlayState.deeplApiKey =
+        typeof parsed.deeplApiKey === "string" ? parsed.deeplApiKey : overlayState.deeplApiKey;
+      overlayState.deeplApiEndpoint =
+        typeof parsed.deeplApiEndpoint === "string" && parsed.deeplApiEndpoint.trim().length > 0
+          ? parsed.deeplApiEndpoint
+          : overlayState.deeplApiEndpoint;
     overlayState.enabledChannels = Array.isArray(parsed.enabledChannels)
       ? parsed.enabledChannels
           .filter((value): value is string => typeof value === "string")
@@ -1124,13 +1355,17 @@ function setDictionaryItems(dictionaryItems: DictionaryItem[]) {
 }
 
 function setApiSettings(settings: {
-  translationProvider: "azure" | "deepl" | "custom";
-  apiKey: string;
-  apiRegion: string;
+  translationProvider: "azure" | "deepl";
+  azureApiKey: string;
+  azureApiRegion: string;
+  deeplApiKey: string;
+  deeplApiEndpoint: string;
 }) {
   overlayState.translationProvider = settings.translationProvider;
-  overlayState.apiKey = settings.apiKey.trim();
-  overlayState.apiRegion = settings.apiRegion.trim();
+  overlayState.azureApiKey = settings.azureApiKey.trim();
+  overlayState.azureApiRegion = settings.azureApiRegion.trim();
+  overlayState.deeplApiKey = settings.deeplApiKey.trim();
+  overlayState.deeplApiEndpoint = settings.deeplApiEndpoint.trim() || "https://api-free.deepl.com";
   translationCache.clear();
   saveOverlayPreferences();
   void loadChatLogSnapshot(overlayState.chatLogPath).catch((error) => {
@@ -1140,18 +1375,25 @@ function setApiSettings(settings: {
 }
 
 async function testApiSettings(settings: {
-  translationProvider: "azure" | "deepl" | "custom";
-  apiKey: string;
-  apiRegion: string;
+  translationProvider: "azure" | "deepl";
+  azureApiKey: string;
+  azureApiRegion: string;
+  deeplApiKey: string;
+  deeplApiEndpoint: string;
 }) {
-  if (settings.translationProvider !== "azure") {
-    return {
-      ok: false,
-      message: "현재는 Azure Translator만 지원합니다."
-    };
+  if (settings.translationProvider === "deepl") {
+    if (!settings.deeplApiKey.trim() || !settings.deeplApiEndpoint.trim()) {
+      return {
+        ok: false,
+        message: "DeepL API Key와 Endpoint를 모두 입력해주세요."
+      };
+    }
   }
 
-  if (!settings.apiKey.trim() || !settings.apiRegion.trim()) {
+  if (
+    settings.translationProvider === "azure" &&
+    (!settings.azureApiKey.trim() || !settings.azureApiRegion.trim())
+  ) {
     return {
       ok: false,
       message: "API Key와 Region을 모두 입력해주세요."
@@ -1159,18 +1401,25 @@ async function testApiSettings(settings: {
   }
 
   const previousProvider = overlayState.translationProvider;
-  const previousKey = overlayState.apiKey;
-  const previousRegion = overlayState.apiRegion;
+  const previousAzureApiKey = overlayState.azureApiKey;
+  const previousAzureApiRegion = overlayState.azureApiRegion;
+  const previousDeeplApiKey = overlayState.deeplApiKey;
+  const previousDeeplApiEndpoint = overlayState.deeplApiEndpoint;
 
   overlayState.translationProvider = settings.translationProvider;
-  overlayState.apiKey = settings.apiKey.trim();
-  overlayState.apiRegion = settings.apiRegion.trim();
+  overlayState.azureApiKey = settings.azureApiKey.trim();
+  overlayState.azureApiRegion = settings.azureApiRegion.trim();
+  overlayState.deeplApiKey = settings.deeplApiKey.trim();
+  overlayState.deeplApiEndpoint = settings.deeplApiEndpoint.trim() || "https://api-free.deepl.com";
 
   try {
-    const translated = await translateWithAzure("Hello from ESO");
-    return {
-      ok: true,
-      message: translated ? "API 연결 테스트에 성공했습니다." : "API 응답은 왔지만 번역 결과가 비어 있습니다."
+      const translated =
+        settings.translationProvider === "azure"
+          ? await translateWithAzure("Hello from ESO")
+          : await translateWithDeepLDirection("Hello from ESO", "en", "ko");
+      return {
+        ok: true,
+        message: translated ? "API 연결 테스트에 성공했습니다." : "API 응답은 왔지만 번역 결과가 비어 있습니다."
     };
   } catch (error) {
     return {
@@ -1180,11 +1429,13 @@ async function testApiSettings(settings: {
           ? `API 연결 테스트 실패: ${error.message}`
           : "API 연결 테스트에 실패했습니다."
     };
-  } finally {
-    overlayState.translationProvider = previousProvider;
-    overlayState.apiKey = previousKey;
-    overlayState.apiRegion = previousRegion;
-  }
+    } finally {
+      overlayState.translationProvider = previousProvider;
+      overlayState.azureApiKey = previousAzureApiKey;
+      overlayState.azureApiRegion = previousAzureApiRegion;
+      overlayState.deeplApiKey = previousDeeplApiKey;
+      overlayState.deeplApiEndpoint = previousDeeplApiEndpoint;
+    }
 }
 
 async function chooseChatLogPath() {
@@ -1264,18 +1515,13 @@ async function translateOutboundAndCopy(text: string) {
     };
   }
 
-  if (overlayState.translationProvider !== "azure") {
-    return {
-      ok: false,
-      translated: "",
-      message: "현재는 Azure Translator만 지원합니다."
-    };
-  }
-
   try {
-    const translated = await translateWithAzureDirection(normalizedText, "ko", "en");
-    clipboard.writeText(translated);
-    return {
+      const translated =
+        overlayState.translationProvider === "azure"
+          ? await translateWithAzureDirection(normalizedText, "ko", "en")
+          : await translateWithDeepLDirection(normalizedText, "ko", "en");
+      clipboard.writeText(translated);
+      return {
       ok: true,
       translated,
       message: "영어 번역문을 클립보드에 복사했습니다."
@@ -2072,8 +2318,10 @@ function getOverlayPreferences(): OverlayPreferences {
     savedBounds: overlayState.savedBounds,
     chatLogPath: overlayState.chatLogPath,
     translationProvider: overlayState.translationProvider,
-    apiKey: overlayState.apiKey,
-    apiRegion: overlayState.apiRegion,
+    azureApiKey: overlayState.azureApiKey,
+    azureApiRegion: overlayState.azureApiRegion,
+    deeplApiKey: overlayState.deeplApiKey,
+    deeplApiEndpoint: overlayState.deeplApiEndpoint,
     enabledChannels: overlayState.enabledChannels
   };
 }
